@@ -1,0 +1,39 @@
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+dependency-reduced-pom.xml
+
+# Test and runtime output
+logs/
+extent-reports/
+test-output/
+surefire-reports/
+*.log
+log.txt
+config.properties
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.classpath
+*.project
+.settings/
+.classpath
+.project
+
+# Java output
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.dump
+*.dumpstream
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

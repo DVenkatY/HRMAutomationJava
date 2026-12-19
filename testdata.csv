@@ -1,0 +1,2 @@
+CreateEmployeeWithMandatory	First Name|John	Last Name|Doe	Emp Id|12345
+CreateEmployeeSkippingMandatory	First Name|John	Last Name|	Emp Id|12345
